@@ -1,0 +1,12 @@
+name: PenguinMob
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Penguin mob with a waddle and fish hunting, inspired by the old mob vote.
+commands:
+  penguin:
+    description: Spawn, list or remove penguins.
+    usage: /penguin <spawn|count|clear>
+  penguinvote:
+    description: Vote to spawn a penguin colony at your position.
+    usage: /penguinvote
